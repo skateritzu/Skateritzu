@@ -274,7 +274,7 @@ function App() {
                 {/* Generate Button */}
                 <Button
                   onClick={handleGenerate}
-                  disabled={isGenerating || !lyrics.trim() || !style.trim()}
+                  disabled={isGenerating || !lyrics.trim() || lyrics.length < 10 || !style.trim()}
                   className="w-full bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white font-semibold py-3 transition-all duration-200 transform hover:scale-[1.02]"
                 >
                   {isGenerating ? (
