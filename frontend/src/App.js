@@ -215,7 +215,7 @@ function App() {
                     id="lyrics"
                     placeholder="Write your song lyrics here... (minimum 10 characters)"
                     value={lyrics}
-                    onChange={(e) => setLyrics(e.target.value)}
+                    onChange={(e) => setLyrics(e.target.value.slice(0, 3000))}
                     className="bg-gray-700/50 border-gray-600 text-white placeholder-gray-400 min-h-[150px] focus:border-purple-400 resize-none"
                     disabled={isGenerating}
                   />
